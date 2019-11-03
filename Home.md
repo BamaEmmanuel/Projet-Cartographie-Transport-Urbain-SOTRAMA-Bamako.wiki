@@ -3,7 +3,7 @@ Welcome to the Projet-Cartographie-Transport-Urbain-SOTRAMA-Bamako wiki!
 
 **Wiki Officiel** : Décrit le projet de Cartographie  Du Transport Urbain (Sotrama)  de Bamako fiancé par la Banque Mondiale. Ce wiki est alimenté et mise à jour au fil de l’évolution du projet.
 
-<br /> # contexte et Justification
+#  Contexte et Justification
 
 La population de Bamako a connu une croissance exponentielle au cours des 40 dernières années. Sauter de moins de 500 millier d'habitants en 1990, à plus d'un million en 2000, la population est estimée à environ 3,3 millions aujourd'hui. Cela s'est traduit par l'expansion urbaine rapide de la ville. Une importante de l'évolution économique et de l'amélioration de la qualité de vie, est le manque de mobilité de la ville, comme c'était le cas auparavant. mis en évidence par l'analyse 2019 de la Banque Mondiale "Bamako - Moteur de la croissance".
 
@@ -34,14 +34,14 @@ Il est le moyen de transport privilégié des citoyens de la capitale malienne, 
 
 Ainsi la structure en charge de l’exécution du projet devra collecter les données pertinentes pour l'ensemble de la ville / SOTRAMA et les mettre à la disposition des utilisateurs finaux et du client.
 
-##   Les données à collecter devraient inclure les aspects suivants du réseau 
+##   Les données à collecter devraient inclure les aspects suivants du réseau  
 
 * Arrêts (grandes intersections, points de repère)
 * Données de déplacement (début/fin du déplacement, durée du déplacement, coûts associés pour différentes sections du déplacement)
 
  ## Jeux de donnée et réutilisation de la donnée
 
-* Produire les jeux de données aux formats	Shapefile et GTFS,
+* Produire les jeux de données aux formats Shapefile et GTFS,
 * Développement d’application et de service autour du transport et mobilité.
 
 #  Les Acteurs impliqués dans le projet
@@ -101,7 +101,7 @@ Dans un premier temps, nous identifions  les lignes constituant le réseau de tr
 
 Ensuite  les agents collecteurs sont déployés dans la ville de Bamako sur la base des lignes sotrama existant  pour la collecte des données.
 
-Les enquêteurs sont repartir  par ligne, effectuent 2 trajets sur la même ligne (aller/retour/heure de pointe et aller/retour/heure avec peu de trafic)  
+Les enquêteurs sont repartir  par ligne, effectuent 2 trajets sur la même ligne (aller/retour/heure de pointe et aller/retour/heure avec peu de trafic)  .
 
 
 Les agents collecteurs sont déployés à bord de la sotrama seront exceptionnellement positionnés avec le conducteur près du pare-brise pour permettre une bonne réception des signaux satellites et pour assurer une bonne précision des points collectés.
