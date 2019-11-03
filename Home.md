@@ -3,7 +3,7 @@ Welcome to the Projet-Cartographie-Transport-Urbain-SOTRAMA-Bamako wiki!
 
 **Wiki Officiel** : Décrit le projet de Cartographie  Du Transport Urbain (Sotrama)  de Bamako fiancé par la Banque Mondiale. Ce wiki est alimenté et mise à jour au fil de l’évolution du projet.
 
-<br /> **# contexte et Justification**
+<br /> # contexte et Justification
 
 La population de Bamako a connu une croissance exponentielle au cours des 40 dernières années. Sauter de moins de 500 millier d'habitants en 1990, à plus d'un million en 2000, la population est estimée à environ 3,3 millions aujourd'hui. Cela s'est traduit par l'expansion urbaine rapide de la ville. Une importante de l'évolution économique et de l'amélioration de la qualité de vie, est le manque de mobilité de la ville, comme c'était le cas auparavant. mis en évidence par l'analyse 2019 de la Banque Mondiale "Bamako - Moteur de la croissance".
 
@@ -17,7 +17,7 @@ Cependant, selon les clients, la qualité du service est médiocre en termes de 
 
 Dans ce contexte, cette assistance technique (AT) aidera le gouvernement du courrier (GoM) à prendre des mesures pour accroître l'accès et la mobilité dans la ville. La Banque mondiale apporte son soutien au développement urbain de Bamako à différents titres, tels que le Projet d'appui à l'administration locale urbaine du Mali (P116602) et les Services analytiques et consultatifs "Moteur de croissance de Bamako" (P171658) et prévoit de soutenir un nouveau projet urbain de Bamako, proposé par le partenaire régional.
 
-# ** Porté et Objectif du Projet**
+# Porté et Objectif du Projet
 
 
 Bamako est une ville très grande par sa superficie et sa population. Elle est desservie principalement par plusieurs moyens de transports en commun tels les mini-cars d’une capacité de 12 – 25 places appelés “SOTRAMA”.
@@ -34,33 +34,33 @@ Il est le moyen de transport privilégié des citoyens de la capitale malienne, 
 
 Ainsi la structure en charge de l’exécution du projet devra collecter les données pertinentes pour l'ensemble de la ville / SOTRAMA et les mettre à la disposition des utilisateurs finaux et du client.
 
-# **Les données à collecter devraient inclure les aspects suivants du réseau **
+##   Les données à collecter devraient inclure les aspects suivants du réseau 
 
 * Arrêts (grandes intersections, points de repère)
 * Données de déplacement (début/fin du déplacement, durée du déplacement, coûts associés pour différentes sections du déplacement)
 
-**## Jeux de donnée et réutilisation de la donnée**
+ ## Jeux de donnée et réutilisation de la donnée
 
 * Produire les jeux de données aux formats	Shapefile et GTFS,
 * Développement d’application et de service autour du transport et mobilité.
 
-**## Les Acteurs impliqués dans le projet**
+#  Les Acteurs impliqués dans le projet
 
-## **  La Banque Mondiale**
+##  La Banque Mondiale
 La Banque Mondiale via GFDRR (the Global Facility for Disaster Reduction and Recovery) est l'institution qui à initié et finance le projet de cartographie du transport public au Mali 
 
 
-## **Billet Express Mali**
+## Billet Express Mali
 
 Startup évoluant dans la transformation digitale du transport routier en Afrique de l'Ouest , est la structure chargée de la mise en œuvre du projet
 
 
-## **OpenStreetMap Mali**
+## OpenStreetMap Mali
 
 La communauté OpenStreetMap Mali, communauté active dans la cartographie numérique libre du Mali, collabore avec la startup Billet Express Mali dans la collecte et la cartographie des lignes de Sotrama.
 
 
-**## L’équipe Projet**
+## L’équipe Projet
 
 **Emmanuel Bama ( Billet Express Mali )**
 
@@ -80,7 +80,7 @@ Budget Officer/Mapping Supervisor
 
 **Les Contributeurs/Consultants**
 
-**Méthodologie**
+# Méthodologie
 
 **Rencontres avec les syndicats de SOTRAMA**
 
